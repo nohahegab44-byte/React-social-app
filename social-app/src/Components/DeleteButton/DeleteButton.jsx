@@ -1,4 +1,4 @@
-import useDeletePost from "../UseDeletePost/useDeletePost";
+import useDeletePost from "../UseDeletePost/UseDeletePost.jsx";
 import { toast } from "react-hot-toast";
 
 export default function DeleteButton({ postId, onDeleted }) {
